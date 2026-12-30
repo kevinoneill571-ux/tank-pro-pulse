@@ -1,0 +1,14 @@
+.DS_Store
+._*
+*.app/
+*.dSYM/
+*.o
+build/
+private/
+backups/
+*.bin
+*.fwsc
+*.prct
+*.wav
+*.log
+.env*
