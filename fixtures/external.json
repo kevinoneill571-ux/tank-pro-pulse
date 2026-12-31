@@ -1,0 +1,13 @@
+{
+  "version": 1, "id": "virtual-100-bars", "seed": 0,
+  "rate": [44100, 1], "tick_hz": 360000000,
+  "blocks": [64], "initial": "zero", "ports": ["offline"],
+  "stop_tick": 72000000000,
+  "clock": {"bpm": [120,120], "intervals": 9599, "jitter_ticks": 0,
+            "drop": [], "disconnect": []},
+  "controls": [[0,1,"button",14,1], [0,2,"button",14,0]],
+  "external": {"timeout_ticks": 36000000, "thru": true,
+               "expected": {"incoming": 9600, "outgoing": 9600, "beats": 400,
+                            "audible": 400, "direct_equal": true, "lost": 0,
+                            "overflow": false, "dropped": 0, "max_delay": 0}}
+}

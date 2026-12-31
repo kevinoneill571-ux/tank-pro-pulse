@@ -1,0 +1,15 @@
+{
+  "version": 1, "id": "virtual-clock-only", "seed": 0,
+  "rate": [44100,1], "tick_hz": 360000000,
+  "blocks": [0,1,63,377,17,128,511], "initial": "zero", "ports": ["offline"],
+  "stop_tick": 900000000, "clock_only": true,
+  "clock": {"bpm": [120,120], "intervals": 119, "jitter_ticks": 0,
+            "drop": [], "disconnect": []},
+  "controls": [[0,1,"button",14,1],[0,2,"button",14,0],
+               [72000000,1,"button",15,1],[75000000,2,"button",15,0],
+               [180000000,1,"button",14,1],[183600000,2,"button",14,0],
+               [360000000,1,"button",14,1],[363600000,2,"button",14,0]],
+  "external": {"timeout_ticks": 36000000, "thru": true,
+               "expected": {"incoming": 120, "outgoing": 120, "beats": 5,
+                            "audible": 4, "direct_equal": true, "lost": 0}}
+}

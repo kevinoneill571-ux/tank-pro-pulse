@@ -1,0 +1,13 @@
+{
+  "version": 1, "id": "virtual-loss", "seed": 17,
+  "rate": [750000,17], "tick_hz": 360000000,
+  "blocks": [0,1,63,377,17,128,511], "initial": "zero", "ports": ["offline"],
+  "stop_tick": 720000000,
+  "clock": {"bpm": [120,150], "intervals": 96, "jitter_ticks": 36000,
+            "drop": [5, 15, 16, 17, 18, 19, 20, 21], "disconnect": [44,50]},
+  "controls": [[0,1,"button",14,1], [0,2,"button",14,0],
+               [190000000,0,"midi",0,250], [410000000,0,"midi",0,251]],
+  "external": {"timeout_ticks": 36000000, "thru": true,
+               "expected": {"incoming": 83, "outgoing": 83, "direct_equal": true,
+                            "lost": 3, "overflow": false, "dropped": 0}}
+}

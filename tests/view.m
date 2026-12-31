@@ -3,7 +3,11 @@
 #include <assert.h>
 int main(int argc,char **argv) {
     @autoreleasepool {
-        assert(argc==2);
+        assert(argc==3);
+        Click settings;
+        Panel panel={0};
+        assert(click_init(&settings,&panel,(PulseRate){44100,1,1000}));
+        assert([previewWave(settings) writeToFile:@(argv[2]) atomically:NO]);
         Face *face=[[Face alloc] initWithFrame:NSMakeRect(0,0,1000,596)];
         [face send:PULSE_BUTTON index:12 value:1];
         [face send:PULSE_BUTTON index:15 value:1];

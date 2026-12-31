@@ -1,0 +1,13 @@
+{
+  "version": 1, "id": "internal-120", "seed": 0,
+  "rate": [44100, 1], "tick_hz": 360000000,
+  "blocks": [64], "initial": "zero", "ports": ["offline"],
+  "stop_tick": 1440000000, "internal_click": true, "clock": null,
+  "controls": [[0, 0, "button", 14, 1], [0, 1, "button", 14, 0],
+               [0, 2, "button", 12, 1], [0, 3, "button", 12, 0],
+               [1440000000, 0, "button", 12, 1], [1440000000, 1, "button", 12, 0]],
+  "expected": {"frames": 176401, "clocks": 0, "last_clock_frame": null,
+               "peaks": [8388608, 4194304],
+               "beats": [[0,1],[22050,2],[44100,3],[66150,4],
+                         [88200,1],[110250,2],[132300,3],[154350,4]]}
+}
